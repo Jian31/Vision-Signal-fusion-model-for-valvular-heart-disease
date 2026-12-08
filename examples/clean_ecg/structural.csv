@@ -1,0 +1,2 @@
+record_id,heart_rate_bpm,pr_ms,qrs_ms,qt_ms,qtc_ms,p_axis_deg,qrs_axis_deg,t_axis_deg,rv5_mv,sv1_mv
+example_001,71.0,169.0,90.0,372.0,404.0,,41.0,,0.71,0.34

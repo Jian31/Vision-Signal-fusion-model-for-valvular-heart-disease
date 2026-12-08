@@ -1,0 +1,5 @@
+-r requirements.txt
+torch>=2.4,<3
+transformers>=4.46,<5
+safetensors>=0.4,<1
+scikit-learn>=1.2,<2
